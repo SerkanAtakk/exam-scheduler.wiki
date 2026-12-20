@@ -26,4 +26,4 @@ Exam Scheduler is a desktop application for Windows and macOS. It is made for a 
 - [[How the Scheduler Works]]
 - [[Development]]
 
-SE 302 term project, Section 1, Team 8.
+SE 302 term project, Section 2, Team 8.
